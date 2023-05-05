@@ -1,6 +1,8 @@
 ### Need Statement
  A Belagavi mall has a games zone center which needs a machine to be used by people for entertainment.
 
+
+**Questions and Answers**
 |**Sl no**|**Questions**|**Answers**|**Objective/Constraint/Function**|
 |----|-------|--------|-----|
 |1|Should the machine be automatic or semiautomatic?|Machine should be semiautomatic|Objective|

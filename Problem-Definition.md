@@ -26,4 +26,48 @@
 
 ### Basic Survey and Requirements
 |**Sl No**|**Observations from survey**|**Requirements**|
-|
+|----|------|--------|
+|1|Weight of machine|It should be easy to carry and transportable|
+|2|Number of operations|Machine should work for more than 10 attempts|
+|3|Cost|It should be built within minimum budget|
+|4|Number of balls to be thrown|Depends on the player|
+|5|Materials to be used|Materials used must be non toxic and light weight|
+
+### Identifying Client's Objectives
+|Sl No|Objectives|
+|----|-----|
+|1|Machine should be semi automatic|
+|2|Machine should be portable|
+|3|Machine should be user friendly|
+
+_Problem Definition 1.1_:
+Design a gaming machine which is entertaining,semi automatic,portable and user friendly.
+
+### Identifying Constraints
+|Sl No|Constraints|
+|----|------|
+|1|Dimensions (1.5*1.5*1.5)ft|
+|2|Machine should be weighed less than 2kg|
+|3|Only one player can play at once|
+|4|Machine is constructed of medium density fibreboard,with wooden or metal inner structures|
+|5|Cost of the machine should be less than Rs.3500|
+|6|It should be made within 50 days|
+
+_Problem Definition 1.2_:
+Design a gaming machine which is entertaining,semi automatic,portable and user friendly.Machine has the dimensions(1.5*1.5*1.5)ft,weighing less than 2kg,constructed of medium density fibreboard,with wooden or metal inner structures,made within 50 days,budget should not exceed Rs.3500 with only one player playing at once.
+
+### Establish Functions
+|Sl No|Functions|
+|----|------|
+|1|Ball fits in the launcher|
+|2|Capacity of the basket to hold the ball|
+|3|Reset of high score|
+|4|No. of balls thrown by player per minute|
+|5|Score is calculated on the distance of basket|
+|6|Ball in the launcher|
+|7|Ball is thrown by the launcher|
+|8|Ball rolls down and gets collected|
+|9|Capacity of launcher to throw a ball|
+
+_Problem Definition 1.3_:
+Design a gaming machine which is entertaining,semi automatic,portable and user friendly.Machine has the dimensions(1.5*1.5*1.5)ft,weighing less than 2kg,constructed of medium density fibreboard,with wooden or metal inner structures,made within 50 days,budget should not exceed Rs.3500 with only one player playing at once.The launcher of the machine has the capacity of max 2ft to throw a ball and the score is calculated based on the distance of the basket and the number of balls basketed,balls roll down and gets collected.

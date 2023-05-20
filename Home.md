@@ -1,2 +1,2 @@
 ### Welcome to the e11repo wiki!
-![Download this pre-designed welcome presentation templates from SlideEgg to create beutiful welcome note_](https://github.com/E-Div-Evensem2023/e11repo/assets/131450431/03e6fdea-9cd9-40de-9080-4cef28a7fbcb)
+<img width="800" alt="Screenshot 2023-05-20 230602" src="https://github.com/E-Div-Evensem2023/e11repo/assets/131450431/e59d9709-8b66-4214-b73b-e8a124483c6f">
